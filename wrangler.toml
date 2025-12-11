@@ -1,0 +1,7 @@
+name = "tg-ai-mod-worker"
+main = "src/worker.ts"
+compatibility_date = "2024-12-10"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+OPENAI_MODEL = "ft:gpt-4o-mini-2024-07-18:your-org:custom" # 替换为实际微调模型ID
